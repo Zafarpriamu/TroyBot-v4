@@ -1,0 +1,8 @@
+{
+  "name": "bitchord-replay-build",
+  "private": true,
+  "description": "Workspace build command for the native BitChord Replay debug APK",
+  "scripts": {
+    "build": "sh ./build-replay.sh"
+  }
+}

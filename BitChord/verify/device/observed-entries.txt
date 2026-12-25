@@ -1,0 +1,4 @@
+Observed logcat lines (not a complete replay traversal):
+12-25 01:43:34.698 I/ReplayFilm( 4231): enter uptimeMs=1003584 card=OPENER chapters=0..0 pageMs=15000.0
+12-25 01:45:59.703 I/ReplayFilm( 4324): enter uptimeMs=1148586 card=OPENER chapters=0..0 pageMs=15000.0
+12-25 01:48:38.413  4514  4514 I ReplayFilm: enter uptimeMs=1307282 card=OPENER chapters=0..0 pageMs=15000.0

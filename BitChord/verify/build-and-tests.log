@@ -1,0 +1,202 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.11.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :app
+ADDON_AUTH_SERVER is not set (local.properties): addons that ask for BitChord auth won't work in this build.
+w: ⚠️ Deprecated Gradle Version
+The used Gradle version (Gradle 8.11.1) is deprecated and will not be supported in future Kotlin Gradle Plugin releases.
+The minimum supported Gradle version will become Gradle 8.14.4 in Kotlin 2.5.0.
+
+This warning can be suppressed in 'gradle.properties':
+    kotlin.suppressGradlePluginWarnings=DeprecatedGradleVersionWarning
+Solution: Please update the Gradle version to at least Gradle 8.14.4.
+
+WARNING: We recommend using a newer Android Gradle plugin to use compile SDK version 37.0
+
+This Android Gradle plugin (8.10.1) was tested up to compile SDK version 36.
+
+You are strongly encouraged to update your project to use a newer
+Android Gradle plugin that has been tested with compile SDK version 37.0.
+
+If you are already using the latest version of the Android Gradle plugin,
+you may need to wait until a newer version with support for compile SDK version 37.0 is available.
+
+For more information refer to the compatibility table:
+https://d.android.com/r/tools/api-level-support
+
+To suppress this warning, add/update
+    android.suppressUnsupportedCompileSdk=36,37,37.0
+to this project's gradle.properties.
+Configuration 'newPipeExtractorRaw' was resolved during configuration time.
+This is a build performance and scalability issue.
+See https://github.com/gradle/gradle/issues/2298
+Run with --info for a stacktrace.
+
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preProdDebugBuild UP-TO-DATE
+> Task :app:mergeProdDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateProdDebugBuildConfig UP-TO-DATE
+> Task :app:stripNewPipeExtractorUtils UP-TO-DATE
+> Task :shared:preBuild UP-TO-DATE
+> Task :shared:preDebugBuild UP-TO-DATE
+> Task :shared:writeDebugAarMetadata UP-TO-DATE
+> Task :sharedUi:preBuild UP-TO-DATE
+> Task :sharedUi:preDebugBuild UP-TO-DATE
+> Task :sharedUi:writeDebugAarMetadata UP-TO-DATE
+> Task :app:checkProdDebugAarMetadata UP-TO-DATE
+> Task :app:generateProdDebugResValues UP-TO-DATE
+> Task :shared:generateDebugResValues UP-TO-DATE
+> Task :shared:generateDebugResources UP-TO-DATE
+> Task :shared:packageDebugResources UP-TO-DATE
+> Task :sharedUi:convertXmlValueResourcesForAndroidDebug NO-SOURCE
+> Task :sharedUi:copyNonXmlValueResourcesForAndroidDebug NO-SOURCE
+> Task :sharedUi:prepareComposeResourcesTaskForAndroidDebug NO-SOURCE
+> Task :sharedUi:convertXmlValueResourcesForAndroidMain NO-SOURCE
+> Task :sharedUi:copyNonXmlValueResourcesForAndroidMain NO-SOURCE
+> Task :sharedUi:prepareComposeResourcesTaskForAndroidMain NO-SOURCE
+> Task :sharedUi:convertXmlValueResourcesForCommonMain UP-TO-DATE
+> Task :sharedUi:copyNonXmlValueResourcesForCommonMain UP-TO-DATE
+> Task :sharedUi:prepareComposeResourcesTaskForCommonMain UP-TO-DATE
+> Task :sharedUi:convertXmlValueResourcesForJvmSharedMain NO-SOURCE
+> Task :sharedUi:copyNonXmlValueResourcesForJvmSharedMain NO-SOURCE
+> Task :sharedUi:prepareComposeResourcesTaskForJvmSharedMain NO-SOURCE
+> Task :sharedUi:copyDebugComposeResourcesToAndroidAssets UP-TO-DATE
+> Task :sharedUi:generateDebugResValues UP-TO-DATE
+> Task :sharedUi:generateDebugResources UP-TO-DATE
+> Task :sharedUi:packageDebugResources UP-TO-DATE
+> Task :app:mapProdDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateProdDebugResources UP-TO-DATE
+> Task :app:mergeProdDebugResources UP-TO-DATE
+> Task :app:packageProdDebugResources UP-TO-DATE
+> Task :app:parseProdDebugLocalResources UP-TO-DATE
+> Task :app:createProdDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksProdDebug UP-TO-DATE
+> Task :shared:extractDeepLinksDebug UP-TO-DATE
+> Task :shared:processDebugManifest UP-TO-DATE
+> Task :sharedUi:extractDeepLinksDebug UP-TO-DATE
+> Task :sharedUi:processDebugManifest UP-TO-DATE
+> Task :app:processProdDebugMainManifest UP-TO-DATE
+> Task :app:processProdDebugManifest UP-TO-DATE
+> Task :app:processProdDebugManifestForPackage UP-TO-DATE
+> Task :shared:compileDebugLibraryResources UP-TO-DATE
+> Task :shared:parseDebugLocalResources UP-TO-DATE
+> Task :shared:generateDebugRFile UP-TO-DATE
+> Task :sharedUi:compileDebugLibraryResources UP-TO-DATE
+> Task :sharedUi:parseDebugLocalResources UP-TO-DATE
+> Task :sharedUi:generateDebugRFile UP-TO-DATE
+> Task :app:processProdDebugResources UP-TO-DATE
+> Task :shared:kmpPartiallyResolvedDependenciesChecker
+> Task :shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :shared:compileDebugKotlinAndroid UP-TO-DATE
+> Task :shared:javaPreCompileDebug UP-TO-DATE
+> Task :shared:compileDebugJavaWithJavac NO-SOURCE
+> Task :shared:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :sharedUi:kmpPartiallyResolvedDependenciesChecker
+> Task :sharedUi:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :sharedUi:generateResourceAccessorsForAndroidMain NO-SOURCE
+> Task :sharedUi:generateResourceAccessorsForCommonMain UP-TO-DATE
+> Task :sharedUi:generateResourceAccessorsForJvmSharedMain NO-SOURCE
+> Task :sharedUi:generateActualResourceCollectorsForAndroidMain UP-TO-DATE
+> Task :sharedUi:generateComposeResClass UP-TO-DATE
+> Task :sharedUi:generateExpectResourceCollectorsForCommonMain UP-TO-DATE
+> Task :sharedUi:generateResourceAccessorsForAndroidDebug NO-SOURCE
+> Task :sharedUi:compileDebugKotlinAndroid UP-TO-DATE
+> Task :sharedUi:javaPreCompileDebug UP-TO-DATE
+> Task :sharedUi:compileDebugJavaWithJavac NO-SOURCE
+> Task :sharedUi:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :app:compileProdDebugKotlin UP-TO-DATE
+> Task :app:javaPreCompileProdDebug UP-TO-DATE
+> Task :app:compileProdDebugJavaWithJavac UP-TO-DATE
+> Task :app:mergeProdDebugShaders UP-TO-DATE
+> Task :app:compileProdDebugShaders NO-SOURCE
+> Task :app:generateProdDebugAssets UP-TO-DATE
+> Task :shared:mergeDebugShaders UP-TO-DATE
+> Task :shared:compileDebugShaders NO-SOURCE
+> Task :shared:debugAssetsCopyForAGP NO-SOURCE
+> Task :shared:generateDebugAssets UP-TO-DATE
+> Task :shared:mergeDebugAssets UP-TO-DATE
+> Task :sharedUi:mergeDebugShaders UP-TO-DATE
+> Task :sharedUi:compileDebugShaders NO-SOURCE
+> Task :sharedUi:debugAssetsCopyForAGP NO-SOURCE
+> Task :sharedUi:generateDebugAssets UP-TO-DATE
+> Task :sharedUi:mergeDebugAssets UP-TO-DATE
+> Task :app:mergeProdDebugAssets UP-TO-DATE
+> Task :app:compressProdDebugAssets UP-TO-DATE
+> Task :app:checkProdDebugDuplicateClasses UP-TO-DATE
+> Task :app:desugarProdDebugFileDependencies UP-TO-DATE
+> Task :app:mergeExtDexProdDebug
+> Task :sharedUi:bundleLibRuntimeToDirDebug
+> Task :shared:bundleLibRuntimeToDirDebug
+> Task :app:mergeLibDexProdDebug
+> Task :sharedUi:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :shared:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :app:dexBuilderProdDebug
+> Task :app:mergeProdDebugGlobalSynthetics
+> Task :app:processProdDebugJavaRes
+> Task :shared:processDebugJavaRes UP-TO-DATE
+> Task :sharedUi:processDebugJavaRes UP-TO-DATE
+> Task :app:mergeProdDebugJavaResource
+> Task :app:mergeProjectDexProdDebug
+> Task :app:configureCMakeDebug[arm64-v8a]
+> Task :app:buildCMakeDebug[arm64-v8a]
+> Task :app:configureCMakeDebug[armeabi-v7a]
+> Task :app:buildCMakeDebug[armeabi-v7a]
+> Task :app:configureCMakeDebug[x86_64]
+> Task :app:buildCMakeDebug[x86_64]
+> Task :app:mergeProdDebugJniLibFolders
+> Task :shared:mergeDebugJniLibFolders
+> Task :shared:mergeDebugNativeLibs NO-SOURCE
+> Task :shared:copyDebugJniLibsProjectOnly
+> Task :sharedUi:mergeDebugJniLibFolders
+> Task :sharedUi:mergeDebugNativeLibs NO-SOURCE
+> Task :sharedUi:copyDebugJniLibsProjectOnly
+> Task :app:mergeProdDebugNativeLibs
+> Task :app:stripProdDebugDebugSymbols
+> Task :app:validateSigningProdDebug
+> Task :app:writeProdDebugAppMetadata
+> Task :app:writeProdDebugSigningConfigVersions
+> Task :app:packageProdDebug
+> Task :app:createProdDebugApkListingFileRedirect
+> Task :app:assembleProdDebug
+> Task :app:assembleDebug
+> Task :app:bundleProdDebugClassesToCompileJar
+> Task :app:preProdDebugAndroidTestBuild SKIPPED
+> Task :app:processProdDebugAndroidTestManifest
+> Task :app:generateProdDebugAndroidTestBuildConfig
+> Task :app:checkProdDebugAndroidTestAarMetadata
+> Task :app:generateProdDebugAndroidTestResValues
+> Task :app:mapProdDebugAndroidTestSourceSetPaths
+> Task :app:generateProdDebugAndroidTestResources
+> Task :app:mergeProdDebugAndroidTestResources
+> Task :app:processProdDebugAndroidTestResources
+> Task :app:compileProdDebugAndroidTestKotlin
+> Task :app:javaPreCompileProdDebugAndroidTest
+> Task :app:compileProdDebugAndroidTestJavaWithJavac
+> Task :app:mergeProdDebugAndroidTestShaders
+> Task :app:compileProdDebugAndroidTestShaders NO-SOURCE
+> Task :app:generateProdDebugAndroidTestAssets UP-TO-DATE
+> Task :app:mergeProdDebugAndroidTestAssets
+> Task :app:compressProdDebugAndroidTestAssets
+> Task :app:checkProdDebugAndroidTestDuplicateClasses
+> Task :app:desugarProdDebugAndroidTestFileDependencies
+> Task :app:mergeExtDexProdDebugAndroidTest
+> Task :app:mergeLibDexProdDebugAndroidTest
+> Task :app:dexBuilderProdDebugAndroidTest
+> Task :app:mergeProdDebugAndroidTestGlobalSynthetics
+> Task :app:processProdDebugAndroidTestJavaRes
+> Task :app:mergeProdDebugAndroidTestJavaResource
+> Task :app:mergeProjectDexProdDebugAndroidTest
+> Task :app:mergeProdDebugAndroidTestJniLibFolders
+> Task :app:mergeProdDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripProdDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:validateSigningProdDebugAndroidTest
+> Task :app:writeProdDebugAndroidTestSigningConfigVersions
+> Task :app:packageProdDebugAndroidTest
+> Task :app:createProdDebugAndroidTestApkListingFileRedirect
+> Task :app:assembleProdDebugAndroidTest
+w: Detected multiple Kotlin daemon sessions at 
+[Incubating] Problems report is available at: file:///vercel/sandbox/workspace/BitChord/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 4m 2s
+121 actionable tasks: 58 executed, 63 up-to-date

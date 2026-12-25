@@ -1,0 +1,13 @@
+// Packaging boundary for the sample, not a replacement app or source tree.
+// Leave every upstream manifest and Gradle script intact. Only prodDebug is delivered.
+gradle.beforeProject { p ->
+    if (p.path == ':app') p.plugins.withId('com.android.application') {
+        p.androidComponents.finalizeDsl { android ->
+            android.sourceSets.main.manifest.srcFile(p.rootProject.file('verify/ReplayManifest.xml'))
+            android.sourceSets.debug.manifest.srcFile(p.rootProject.file('verify/EmptyDebugManifest.xml'))
+        }
+        p.androidComponents.beforeVariants(p.androidComponents.selector().all()) { v ->
+            if (v.name != 'prodDebug') v.enable = false
+        }
+    }
+}

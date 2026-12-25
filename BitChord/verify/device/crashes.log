@@ -1,0 +1,19 @@
+--------- beginning of crash
+12-25 01:46:58.468 E/AndroidRuntime( 4470): FATAL EXCEPTION: main
+12-25 01:46:58.468 E/AndroidRuntime( 4470): Process: com.agon.app, PID: 4470
+12-25 01:46:58.468 E/AndroidRuntime( 4470): java.lang.RuntimeException: Unable to instantiate instrumentation ComponentInfo{com.agon.app.test/androidx.test.runner.AndroidJUnitRunner}: java.lang.ClassNotFoundException: Didn't find class "androidx.test.runner.AndroidJUnitRunner" on path: DexPathList[[zip file "/system/framework/android.test.runner.jar", zip file "/system/framework/android.test.mock.jar", zip file "/system/framework/android.test.base.jar", zip file "/data/app/~~O14VEOA2vO9jyvD8DgE-8A==/com.agon.app.test-jfXooyMZgadPj3wTbj1d_Q==/base.apk", zip file "/data/app/~~viRKXK2_beUim-KM7LzohA==/com.agon.app-K1JNepKsk-XsTSW68TK42A==/base.apk"],nativeLibraryDirectories=[/system/lib64, /system_ext/lib64]]
+12-25 01:46:58.468 E/AndroidRuntime( 4470): 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6647)
+12-25 01:46:58.468 E/AndroidRuntime( 4470): 	at android.app.ActivityThread.access$1300(ActivityThread.java:237)
+12-25 01:46:58.468 E/AndroidRuntime( 4470): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1913)
+12-25 01:46:58.468 E/AndroidRuntime( 4470): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-25 01:46:58.468 E/AndroidRuntime( 4470): 	at android.os.Looper.loop(Looper.java:223)
+12-25 01:46:58.468 E/AndroidRuntime( 4470): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-25 01:46:58.468 E/AndroidRuntime( 4470): 	at java.lang.reflect.Method.invoke(Native Method)
+12-25 01:46:58.468 E/AndroidRuntime( 4470): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-25 01:46:58.468 E/AndroidRuntime( 4470): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-25 01:46:58.468 E/AndroidRuntime( 4470): Caused by: java.lang.ClassNotFoundException: Didn't find class "androidx.test.runner.AndroidJUnitRunner" on path: DexPathList[[zip file "/system/framework/android.test.runner.jar", zip file "/system/framework/android.test.mock.jar", zip file "/system/framework/android.test.base.jar", zip file "/data/app/~~O14VEOA2vO9jyvD8DgE-8A==/com.agon.app.test-jfXooyMZgadPj3wTbj1d_Q==/base.apk", zip file "/data/app/~~viRKXK2_beUim-KM7LzohA==/com.agon.app-K1JNepKsk-XsTSW68TK42A==/base.apk"],nativeLibraryDirectories=[/system/lib64, /system_ext/lib64]]
+12-25 01:46:58.468 E/AndroidRuntime( 4470): 	at dalvik.system.BaseDexClassLoader.findClass(BaseDexClassLoader.java:207)
+12-25 01:46:58.468 E/AndroidRuntime( 4470): 	at java.lang.ClassLoader.loadClass(ClassLoader.java:379)
+12-25 01:46:58.468 E/AndroidRuntime( 4470): 	at java.lang.ClassLoader.loadClass(ClassLoader.java:312)
+12-25 01:46:58.468 E/AndroidRuntime( 4470): 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6643)
+12-25 01:46:58.468 E/AndroidRuntime( 4470): 	... 8 more

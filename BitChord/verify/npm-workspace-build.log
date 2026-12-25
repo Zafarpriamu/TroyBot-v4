@@ -1,0 +1,13 @@
+
+> build
+> sh ./build-replay.sh
+
+> Task :app:packageProdDebug UP-TO-DATE
+> Task :app:createProdDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:assembleProdDebug UP-TO-DATE
+> Task :app:assembleDebug UP-TO-DATE
+[Incubating] Problems report is available at: file:///vercel/sandbox/workspace/BitChord/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 21s
+92 actionable tasks: 8 executed, 84 up-to-date
+BitChord prodDebug: app/build/outputs/apk/prod/debug/app-prod-universal-debug.apk

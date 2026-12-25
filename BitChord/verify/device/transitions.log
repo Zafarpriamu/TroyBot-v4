@@ -1,0 +1,9 @@
+--------- beginning of main
+12-25 01:48:38.413 I/ReplayFilm( 4514): enter uptimeMs=1307282 card=OPENER chapters=0..0 pageMs=15000.0
+12-25 01:48:56.899 I/ReplayFilm( 4514): enter uptimeMs=1325762 card=MINUTES chapters=1..1 pageMs=15000.0
+12-25 01:49:16.131 I/ReplayFilm( 4514): enter uptimeMs=1345017 card=BUSIEST_DAY chapters=2..2 pageMs=15000.0
+12-25 01:49:35.103 I/ReplayFilm( 4514): enter uptimeMs=1363986 card=CLOCK chapters=3..3 pageMs=15000.0
+12-25 01:49:55.158 I/ReplayFilm( 4514): enter uptimeMs=1384044 card=GENRES chapters=4..4 pageMs=15000.0
+12-25 01:50:13.040 I/ReplayFilm( 4514): enter uptimeMs=1401926 card=TOP_ARTISTS chapters=5..5 pageMs=15000.0
+12-25 01:50:30.453 I/ReplayFilm( 4514): enter uptimeMs=1419334 card=ARTIST_REVEAL chapters=6..6 pageMs=15000.0
+12-25 01:50:50.385 I/ReplayFilm( 4514): enter uptimeMs=1439253 card=SONG_REVEAL chapters=7..8 pageMs=10800.0

@@ -1,0 +1,66 @@
+Physical size: 1080x2400
+Physical density: 420
+Android/sdk_phone_x86_64/generic_x86_64:11/RSR1.210722.013.A2/10067904:userdebug/test-keys
+x86_64
+
+app-prod-x86_64-debug.apk /vercel/sandbox/workspace/BitChord/app/build/outputs/apk/prod/debug/app-prod-x86_64-debug.apk: 1 file pushed, 0 skipped. 2.6 MB/s (110173479 bytes in 40.363s)
+Performing Push Install
+Success
+
+app-prod-debug-androidTest.apk /vercel/sandbox/workspace/BitChord/app/build/outputs/apk/androidTest/prod/debug/app-prod-debug-androidTest.apk: 1 file pushed, 0 skipped. 264.5 MB/s (574447 bytes in 0.002s)
+Performing Push Install
+Success
+
+app-debug.apk /tmp/replay-reference/app/build/outputs/apk/debug/app-debug.apk: 1 file pushed, 0 skipped. 2.6 MB/s (26057342 bytes in 9.447s)
+Performing Push Install
+Success
+
+app-debug-androidTest.apk /tmp/replay-reference/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk: 1 file pushed, 0 skipped. 201.8 MB/s (265981 bytes in 0.001s)
+Performing Push Install
+Success
+
+sample-contract.txt ION_STATUS: stream=
+com.agon.app.film.FilmDeviceTest:
+INSTRUMENTATION_STATUS: test=sampleContract
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.agon.app.film.FilmDeviceTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=sampleContract
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: stream=
+
+Time: 1.795
+
+OK (1 test)
+
+
+INSTRUMENTATION_CODE: -1
+
+host-interactions.txt ctivity launch request was 1798162981661 and now the last time the queue went idle was: 1798162981661. If these numbers are the same your activity might be hogging the event queue.
+	at androidx.test.runner.MonitoringInstrumentation.startActivitySync(MonitoringInstrumentation.java:537)
+	at com.agon.app.film.HostInteractions.launch(HostInteractions.kt:50)
+	at com.agon.app.film.HostInteractions.storyControls(HostInteractions.kt:54)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1
+
+film-capture.txt your reference the last time the event queue was idle before your activity launch request was 1798163122652 and now the last time the queue went idle was: 1798163122652. If these numbers are the same your activity might be hogging the event queue.
+	at androidx.test.runner.MonitoringInstrumentation.startActivitySync(MonitoringInstrumentation.java:537)
+	at com.agon.app.film.FilmDeviceTest.captureChapterHeroes(FilmDeviceTest.kt:73)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1
+
+reference-capture.txt INSTRUMENTATION_RESULT: shortMsg=Process crashed.
+INSTRUMENTATION_CODE: 0
+
+Device checks complete. Inspect individual results, not just this runner status.

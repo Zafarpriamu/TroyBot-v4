@@ -1,0 +1,8 @@
+// Verification-only inputs; no test controls or deterministic clocks enter the delivered APK.
+gradle.beforeProject { p ->
+    if (p.path == ':app') p.plugins.withId('com.android.application') {
+        p.androidComponents.finalizeDsl { a ->
+            a.sourceSets.androidTest.java.setSrcDirs([p.rootProject.file('verify/tests')])
+        }
+    }
+}

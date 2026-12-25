@@ -1,0 +1,12 @@
+{
+  "compared": [
+    "app-prod-universal-debug.apk",
+    "app-prod-x86_64-debug.apk"
+  ],
+  "same_uncompressed_crcs_and_lengths": true,
+  "dex_entries": 36,
+  "x86_64_native_libraries": 12,
+  "res_files": 1487,
+  "resources_arsc": true,
+  "no_spectrum_or_mp3": true
+}

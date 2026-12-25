@@ -1,0 +1,79 @@
+{
+  "pinned_historical_files_modified": [
+    "app/src/main/java/com/music/bitchord/MainActivity.kt",
+    "app/src/main/java/com/music/bitchord/ui/replay/year/ReplayYearSlides.kt",
+    "app/src/main/java/com/music/bitchord/ui/replay/year/ReplayYearStories.kt"
+  ],
+  "byte_identical_vendor_sha256": {
+    "engine/Art.kt": "5d68bea4b99fb0e9da2c717450db4689e9b031ce4723d5db4cb9e7ffe29a17c3",
+    "engine/Film.kt": "bf817a3e452562163cd06de98d060a714809e595397b55f2d70dec58a287d49f",
+    "engine/FinaleScenes.kt": "f50a2e3f5d87b1c916245ee1052e9e71269223fb99aea276764e35fb38b563ed",
+    "engine/Frame.kt": "f6453ef955af72ddc79560079754cf964db99d8c2e734e71d3da805c7d4ba670",
+    "engine/Maths.kt": "d1f6e7dfd24c16d40d2b0fa0f004ecb609a7e25982c1f89c9189d084a10b0d3f",
+    "engine/MusicScenes.kt": "e07eb5bd4815dc317d3bf642f89e181ef0be6e5e6e642a8a6a7081fa6dc3a507",
+    "engine/Opening.kt": "403a9ef2f7e1140be55375acee3b133c2b9fde65035e6238af2de0cc96771853",
+    "engine/TimeScenes.kt": "6bce7039d63887e635378f2d956b0cd63bd84d7adef97778c6c09888fd51e3d5",
+    "data/ReplayData.kt": "39c7423075771098f380c6298aea71f4eed78fbec63c6aa94b3f304043c02cb1"
+  },
+  "fonts_weight": {
+    "inter_tight_black": 900,
+    "inter_tight_extrabold": 800,
+    "archivo_black": 400,
+    "instrument_serif_italic": 400,
+    "dm_sans_semibold": 600,
+    "dm_sans_extrabold": 800,
+    "space_mono_bold": 700
+  },
+  "art_pixels": {
+    "listener": [
+      1024,
+      1024
+    ],
+    "artist_mara": [
+      1024,
+      1024
+    ],
+    "artist_kofi": [
+      1024,
+      1024
+    ],
+    "artist_ferries": [
+      1024,
+      1024
+    ],
+    "artist_aya": [
+      1024,
+      1024
+    ],
+    "artist_juno": [
+      1024,
+      1024
+    ],
+    "cover_glass": [
+      1024,
+      1024
+    ],
+    "cover_neon": [
+      1024,
+      1024
+    ],
+    "cover_monsoon": [
+      1024,
+      1024
+    ],
+    "cover_ember": [
+      1024,
+      1024
+    ],
+    "cover_velvet": [
+      1024,
+      1024
+    ],
+    "cover_orbit": [
+      1024,
+      1024
+    ]
+  },
+  "release_key_absent": true,
+  "audio_and_spectrum_absent": true
+}
