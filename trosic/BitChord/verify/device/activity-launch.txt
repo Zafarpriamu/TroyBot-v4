@@ -1,6 +1,0 @@
-Starting: Intent { cmp=com.music.bitchord/.MainActivity }
-Status: timeout
-LaunchState: UNKNOWN (-1)
-Activity: com.music.bitchord/.MainActivity
-WaitTime: 12464
-Complete
